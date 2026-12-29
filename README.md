@@ -9,4 +9,4 @@ Computer science student from Egypt. I use Arch Linux and mostly write Python. C
 
 ## Tools
 
-Arch Linux, GNOME, Python, VS Code, Git
+Arch Linux, GNOME, Python, VS Code, Git, Codex, Antigravity
